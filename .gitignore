@@ -1,1 +1,36 @@
+node_modules/
+dist/
+dist-electron/
+*.log
+smoke-result.txt
+test.log
+dist-test/
+vendor/whisper/
+vendor/models/
+vendor/*.zip
+vendor/*.log
+vendor/*.json
+vendor/diarize/
+vendor/sherpa/
+vendor/*.tar.bz2
+vendor/*.cjs
+vendor/*.txt
+release/
+assets/*.tmp
+final-run.txt
+portable-check.txt
+bench-long-result.txt
+# Local release evidence, staging and agent task notes (machine-specific, not for the public repo)
+release-verify/
+release-rollback/
+release-staging/
+.agents/
+
+# Release-readiness reports and scratch files (contain local paths, not for the public repo)
+docs/release/
+
+# Generated test audio (Windows voices; see README, Tests)
+tests/fixtures/synthetic-speech.wav
+tests/fixtures/dialogues/*.wav
+
 
