@@ -1,0 +1,35 @@
+{
+  "name": "boobrief",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "BooBrief: a friendly desktop ghost that turns conversations into rule-based meeting minutes, with local speech-to-text.",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build:renderer": "vite build",
+    "build:main": "tsc -p tsconfig.electron.json",
+    "build": "npm run typecheck && npm run build:renderer && npm run build:main",
+    "start": "electron .",
+    "launch": "npm run build && electron .",
+    "test:unit": "tsc -p tsconfig.test.json && node --test dist-test/tests/",
+    "test": "npm run build && npm run test:unit && electron scripts/smoke.cjs",
+    "smoke": "electron scripts/smoke.cjs",
+    "make:speech": "node scripts/make-speech.cjs",
+    "fetch:models": "node scripts/fetch-models.cjs",
+    "package": "npm run build && node scripts/package-portable.cjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.10",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "electron": "^45.5.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}

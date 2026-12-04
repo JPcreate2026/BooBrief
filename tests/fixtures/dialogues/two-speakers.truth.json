@@ -1,0 +1,44 @@
+{
+  "voices": {
+    "A": "Microsoft Zira Desktop",
+    "B": "Microsoft David Desktop"
+  },
+  "turns": [
+    {
+      "speaker": "A",
+      "startMs": 0,
+      "endMs": 5135,
+      "text": "Thanks for joining the Lantern planning call. Let us review the beta."
+    },
+    {
+      "speaker": "B",
+      "startMs": 5735,
+      "endMs": 11345,
+      "text": "Happy to help. The beta build is ready for testing on all devices."
+    },
+    {
+      "speaker": "A",
+      "startMs": 11945,
+      "endMs": 16520,
+      "text": "Great news. I will send the release notes by Thursday."
+    },
+    {
+      "speaker": "B",
+      "startMs": 17120,
+      "endMs": 20095,
+      "text": "I will update the test plan by Friday."
+    },
+    {
+      "speaker": "A",
+      "startMs": 20695,
+      "endMs": 23565,
+      "text": "We agreed to ship the beta next Monday."
+    },
+    {
+      "speaker": "B",
+      "startMs": 24165,
+      "endMs": 28985,
+      "text": "Sounds good. I will book the demo room for the launch review."
+    }
+  ]
+}

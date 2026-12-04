@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "outDir": "dist-test",
+    "rootDir": ".",
+    "strict": true,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": ["tests", "electron/security.ts", "electron/whisperRunner.ts", "electron/align.ts", "src/services/wavEncode.ts", "src/services/ruleBased.ts", "src/services/transcriptParser.ts", "src/services/markdown.ts", "src/services/pipeline.ts", "src/services/simulated.ts", "src/data/samples.ts", "src/types.ts"]
+}

@@ -1,0 +1,38 @@
+{
+  "voices": {
+    "A": "Microsoft Zira Desktop",
+    "B": "Microsoft David Desktop"
+  },
+  "turns": [
+    {
+      "speaker": "A",
+      "startMs": 0,
+      "endMs": 9360,
+      "text": "Welcome to the Haunted Bakery planning meeting. We've decided to open on December fifteenth. I will finish designing the menu by Friday."
+    },
+    {
+      "speaker": "B",
+      "startMs": 9960,
+      "endMs": 18680,
+      "text": "That sounds great. I will order the baking supplies by Monday. Our biggest concern is that the packaging might arrive late."
+    },
+    {
+      "speaker": "A",
+      "startMs": 19280,
+      "endMs": 25535,
+      "text": "We've agreed to use white boxes as a backup. We still need someone to decorate the bakery."
+    },
+    {
+      "speaker": "B",
+      "startMs": 26135,
+      "endMs": 30405,
+      "text": "I will also prepare the advertising materials by Wednesday."
+    },
+    {
+      "speaker": "A",
+      "startMs": 31005,
+      "endMs": 35150,
+      "text": "Excellent. Thank you for joining today's meeting."
+    }
+  ]
+}

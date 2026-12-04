@@ -1,0 +1,32 @@
+{
+  "voices": {
+    "A": "Microsoft Zira Desktop",
+    "B": "Microsoft David Desktop"
+  },
+  "turns": [
+    {
+      "speaker": "B",
+      "startMs": 0,
+      "endMs": 4280,
+      "text": "This is a short solo update about the fictional Harbor project."
+    },
+    {
+      "speaker": "B",
+      "startMs": 4780,
+      "endMs": 8595,
+      "text": "The prototype is running and the first tests look stable."
+    },
+    {
+      "speaker": "B",
+      "startMs": 9095,
+      "endMs": 12255,
+      "text": "I will draft the budget summary by Wednesday."
+    },
+    {
+      "speaker": "B",
+      "startMs": 12755,
+      "endMs": 15170,
+      "text": "That is all from me for today."
+    }
+  ]
+}

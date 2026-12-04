@@ -1,0 +1,44 @@
+{
+  "voices": {
+    "A": "Microsoft Zira Desktop",
+    "B": "Microsoft David Desktop"
+  },
+  "turns": [
+    {
+      "speaker": "A",
+      "startMs": 0,
+      "endMs": 2800,
+      "text": "Can you review the slides by Tuesday?"
+    },
+    {
+      "speaker": "B",
+      "startMs": 2880,
+      "endMs": 4155,
+      "text": "Sure."
+    },
+    {
+      "speaker": "A",
+      "startMs": 4235,
+      "endMs": 5770,
+      "text": "Thanks."
+    },
+    {
+      "speaker": "B",
+      "startMs": 5850,
+      "endMs": 7860,
+      "text": "No problem at all."
+    },
+    {
+      "speaker": "A",
+      "startMs": 7940,
+      "endMs": 10190,
+      "text": "Next topic is the venue."
+    },
+    {
+      "speaker": "B",
+      "startMs": 10270,
+      "endMs": 11545,
+      "text": "Okay."
+    }
+  ]
+}
